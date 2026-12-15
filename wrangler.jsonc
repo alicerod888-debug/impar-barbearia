@@ -16,7 +16,7 @@
   // Variáveis NÃO secretas (podem ficar versionadas). Secrets NUNCA vão aqui:
   // use `npx wrangler secret put NOME` (veja README).
   "vars": {
-    "SITE_URL": "https://SEU-DOMINIO-OU-WORKER.workers.dev"
+    "SITE_URL": "https://impar-barbearia.alice-rod888.workers.dev"
   },
   // Mantém variáveis/secrets criados pelo painel da Cloudflare ao rodar o deploy.
   "keep_vars": true
